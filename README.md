@@ -1,26 +1,34 @@
-# 📊 CPE 031 - Data Visualization & Analysis
+# 📊 CPE 031 - Visualizations and Data Analysis
 
-This repository contains my coursework, laboratory exercises, activities, and projects for **CPE 031 - Data Visualization & Analysis**.
+The goal of this repository is to document my progress and showcase the different techniques and tools I learned for analyzing datasets and creating meaningful data visualizations.
 
 ## 📁 Repository Contents
 
-- Laboratory Exercises
-- Programming Activities
-- Data Visualization & Analysis Projects
-- Datasets
-- Documentation
+* Laboratory Exercises
+* Programming Activities
+* Course Projects
+* Data Analysis Exercises
+* Data Visualization Outputs
+* Datasets and Documentation
 
 ## 🛠️ Tools & Technologies
 
-- Python
-- Google Collab
-- Git
-- GitHub
+* Python
+* Google Collab
+* Git & GitHub
 
-## 👨‍💻 Student
+## 👨‍💻 Student Information
 
-**Matt John C. Acala**
+**Name:** Matt John C. Acala
 
-CPE21S2
-Computer Engineering Student  
-Technological Institute of the Philippines
+**Program:** Bachelor of Science in Computer Engineering
+
+**Section:** CPE21S2
+
+**Course:** CPE 031 - Visualizations and Data Analysis
+
+**Institution:** Technological Institute of the Philippines – Quezon City
+
+---
+
+*This repository will be updated throughout the semester as new laboratory exercises, activities, and projects are completed.*
