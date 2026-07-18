@@ -38,7 +38,7 @@ The purpose of this repository is to document my learning journey in data analys
 
 <p align="left">
 
-<img src="https://skillicons.dev/icons?i=python,github,git,vscode" />
+<img src="https://skillicons.dev/icons?i=python,github,vscode" />
 
 <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white"/>
 
@@ -58,18 +58,6 @@ The purpose of this repository is to document my learning journey in data analys
 
 ---
 
-# 📈 GitHub Statistics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Acalacpe&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Acalacpe&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
 # 🌐 Connect with Me
 
 <p align="center">
@@ -78,15 +66,12 @@ The purpose of this repository is to document my learning journey in data analys
 <img src="https://skillicons.dev/icons?i=github" height="45"/>
 </a>
 
-<a href="https://www.facebook.com/">
+<a href="https://www.facebook.com/Tagakirisu">
 <img src="https://img.icons8.com/color/48/facebook-new.png" height="45"/>
 </a>
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.icons8.com/color/48/linkedin.png" height="45"/>
-</a>
 
-<a href="mailto:your-email@example.com">
+<a href="mailto:matt.acala04@gmail.com>
 <img src="https://img.icons8.com/color/48/gmail-new.png" height="45"/>
 </a>
 
@@ -100,6 +85,6 @@ The purpose of this repository is to document my learning journey in data analys
 
 This repository will continue to grow as new laboratory exercises, programming activities, and course projects are completed throughout the semester.
 
-**Happy Coding! 🚀**
+**Don't Stop Hangga't Hindi ka pa Masarap!💪**
 
 </div>
